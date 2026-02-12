@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Docker
+# This is managed by a docker volume, but good to ignore
+# in case it's ever created locally.
+postgres_data/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
